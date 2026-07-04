@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+vbcu_env/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Model caches / large downloads
+*.pt
+*.bin
+.cache/
+~/.cache/whisper/
+
+# Audio + generated artifacts (don't commit user data or reports)
+*.wav
+*.mp3
+uploads/
+reports/
+*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+*.log
